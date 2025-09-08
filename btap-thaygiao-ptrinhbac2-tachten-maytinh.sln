@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "btap-thaygiao-ptrinhbac2-tachten-maytinh", "btap-thaygiao-ptrinhbac2-tachten-maytinh.csproj", "{C72617AD-BF70-4D8E-8D63-D0F345A980B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "calculator", "..\calculator\calculator.csproj", "{44D76652-7BA9-4FD1-8FF4-DAC4DD5A8C33}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C72617AD-BF70-4D8E-8D63-D0F345A980B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C72617AD-BF70-4D8E-8D63-D0F345A980B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C72617AD-BF70-4D8E-8D63-D0F345A980B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C72617AD-BF70-4D8E-8D63-D0F345A980B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{44D76652-7BA9-4FD1-8FF4-DAC4DD5A8C33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44D76652-7BA9-4FD1-8FF4-DAC4DD5A8C33}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44D76652-7BA9-4FD1-8FF4-DAC4DD5A8C33}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44D76652-7BA9-4FD1-8FF4-DAC4DD5A8C33}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D270BF47-BCF1-4EE8-BD75-88F7C78BDFE0}
+	EndGlobalSection
+EndGlobal
